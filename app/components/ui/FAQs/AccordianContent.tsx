@@ -1,7 +1,7 @@
 "use client";
 
 import { ReactNode, type HTMLAttributes } from "react";
-import { useAccordionItem } from "./AccordionItem";
+import { useAccordionItem } from "./AccordianItem";
 
 type AccordionContentProps = HTMLAttributes<HTMLDivElement> & {
   children: ReactNode;

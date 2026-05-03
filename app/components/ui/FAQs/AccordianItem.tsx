@@ -7,7 +7,7 @@ import {
   useId,
   type HTMLAttributes,
 } from "react";
-import { AccordionContext } from "./Accordion";
+import { AccordionContext } from "./Accordian";
 
 type AccordionItemContextValue = {
   value: string;

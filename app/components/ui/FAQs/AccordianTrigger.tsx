@@ -1,7 +1,7 @@
 "use client";
 
 import { ReactNode, type ButtonHTMLAttributes } from "react";
-import { useAccordionItem } from "./AccordionItem";
+import { useAccordionItem } from "./AccordianItem";
 
 type AccordionTriggerProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   children: ReactNode;

@@ -3,7 +3,7 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "../UI";
+} from "../../ui/FAQs";
 
 type Question = {
   question: string;
